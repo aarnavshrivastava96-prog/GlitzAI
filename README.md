@@ -32,3 +32,6 @@ How do u work offline?
 It will say That's a secret
 
 Note!: AI is still in development and cannot generate images, also AI is still learning and can make mistakes, so double check answers<img width="1344" height="756" alt="image_ea70a903" src="https://github.com/user-attachments/assets/93041f7e-f99d-41cf-9d99-80771f503fec" />
+However, there are dependencies too that will not come pre built with the command and needs to be installed manually
+-Ollama
+-Ms Edge (pre built on windows pc)
