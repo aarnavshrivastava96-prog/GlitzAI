@@ -13,3 +13,9 @@ if u dont know the meaning of failure then here it is for you :D
 ```
 Failure is a noun that means a lack of success, not doing something expected, or something stopping working properly
 ```
+once it will start working, You can use it freely, but it's functionality is that it can work Oflline!, so u dont have to worry abt not having internet all the time though the installation process still needs it!
+
+if u don't know what is AI (Artificial Intelligence) then it is
+```
+Artificial intelligence (AI) is the ability of computer systems to perform tasks that usually require human intelligence, such as learning from data, understanding language, recognizing patterns, solving problems, and making decisions. Coined in the mid-1950s, it combines data, algorithms, and computing power to spot patterns and generate predictions, actions, or content.
+```
