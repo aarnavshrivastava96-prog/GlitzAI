@@ -1,5 +1,10 @@
+# NexoLabs
+AAR STUDIOS has now officially changed its name to NexoLabs, meaning now everything owned under AAR STUDIOS is now NexoLabs.
+
+This states that GlitzAI is made under NexoLabs!
+
 # GlitzAI
-This is a project made by Aarnav Shrivastava (for what is provided) of Grade 7
+This is a project made by Aarnav Shrivastava (for what is provided) of Grade 7 under NexoLabs (rename of AAR STUDIOS)
 
 To use this project, what u need to do is to open the Windows Powershell and type this out
 
