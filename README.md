@@ -38,3 +38,10 @@ However, there are dependencies too that will not come pre built with the comman
 -Ollama
 
 -Ms Edge (pre built on windows pc)
+
+
+## GlitzAI Repository Views
+
+![GlitzAI repository views](https://raw.githubusercontent.com/aarnavshrivastava96-prog/GlitzAI/main/docs/views.svg)
+
+<!-- GlitzAI traffic chart -->
