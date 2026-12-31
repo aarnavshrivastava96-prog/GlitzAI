@@ -31,7 +31,17 @@ def main():
     daily = old.get("daily", {})
     payload = fetch_traffic()
     for point in payload.get("views", []):
-        day = dt.datetime.fromtimestamp(point["timestamp"], dt.timezone.utc).date().isoformat()
+        timestamp = point["timestamp"]
+        if isinstance(timestamp, str):
+            try:
+                parsed = dt.datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
+                if parsed.tzinfo is None:
+                    parsed = parsed.replace(tzinfo=dt.timezone.utc)
+                day = parsed.astimezone(dt.timezone.utc).date().isoformat()
+            except ValueError:
+                day = dt.datetime.fromtimestamp(float(timestamp), dt.timezone.utc).date().isoformat()
+        else:
+            day = dt.datetime.fromtimestamp(float(timestamp), dt.timezone.utc).date().isoformat()
         daily[day] = {"views": int(point["count"]), "uniques": int(point["uniques"])}
     daily = dict(sorted(daily.items()))
     DATA.write_text(json.dumps({"repository": OWNER, "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(), "daily": daily}, indent=2) + "\n")
