@@ -5,9 +5,9 @@
 <rect width="100%" height="100%" rx="18" fill="#ffffff"/>
 <text x="42" y="48" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#202124">GlitzAI repository views</text>
 <text x="42" y="75" font-family="Arial,sans-serif" font-size="13" fill="#687078">aarnavshrivastava96-prog / GlitzAI · daily GitHub traffic</text>
-<text x="82" y="128" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#202124">66</text>
-<text x="197" y="128" font-family="Arial,sans-serif" font-size="13" fill="#687078">views in 15 recorded days</text>
-<text x="964" y="126" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#687078">Latest day: 47 views</text>
+<text x="82" y="128" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#202124">71</text>
+<text x="197" y="128" font-family="Arial,sans-serif" font-size="13" fill="#687078">views in 16 recorded days</text>
+<text x="964" y="126" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#687078">Latest day: 5 views</text>
 <line x1="82" y1="415.0" x2="964" y2="415.0" stroke="#e9ecef" stroke-width="1"/>
 <text x="66" y="420.0" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#687078">0</text>
 <line x1="82" y1="334.2" x2="964" y2="334.2" stroke="#e9ecef" stroke-width="1"/>
@@ -18,25 +18,26 @@
 <text x="66" y="177.8" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#687078">38</text>
 <line x1="82" y1="92.0" x2="964" y2="92.0" stroke="#e9ecef" stroke-width="1"/>
 <text x="66" y="97.0" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#687078">50</text>
-<polygon points="82.0,415 82.0,376.2 145.0,415.0 208.0,415.0 271.0,415.0 334.0,415.0 397.0,415.0 460.0,415.0 523.0,415.0 586.0,415.0 649.0,415.0 712.0,356.9 775.0,389.2 838.0,415.0 901.0,415.0 964.0,111.4 964.0,415" fill="url(#area)"/>
-<line x1="82.0" y1="376.2" x2="145.0" y2="415.0" stroke="#d83b35" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="145.0" y1="415.0" x2="208.0" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="208.0" y1="415.0" x2="271.0" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="271.0" y1="415.0" x2="334.0" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="334.0" y1="415.0" x2="397.0" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="397.0" y1="415.0" x2="460.0" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="460.0" y1="415.0" x2="523.0" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="523.0" y1="415.0" x2="586.0" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="586.0" y1="415.0" x2="649.0" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="649.0" y1="415.0" x2="712.0" y2="356.9" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="712.0" y1="356.9" x2="775.0" y2="389.2" stroke="#d83b35" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="775.0" y1="389.2" x2="838.0" y2="415.0" stroke="#d83b35" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="838.0" y1="415.0" x2="901.0" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
-<line x1="901.0" y1="415.0" x2="964.0" y2="111.4" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="82.0,415 82.0,376.2 140.8,415.0 199.6,415.0 258.4,415.0 317.2,415.0 376.0,415.0 434.8,415.0 493.6,415.0 552.4,415.0 611.2,415.0 670.0,356.9 728.8,389.2 787.6,415.0 846.4,415.0 905.2,111.4 964.0,382.7 964.0,415" fill="url(#area)"/>
+<line x1="82.0" y1="376.2" x2="140.8" y2="415.0" stroke="#d83b35" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="140.8" y1="415.0" x2="199.6" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="199.6" y1="415.0" x2="258.4" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="258.4" y1="415.0" x2="317.2" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="317.2" y1="415.0" x2="376.0" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="376.0" y1="415.0" x2="434.8" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="434.8" y1="415.0" x2="493.6" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="493.6" y1="415.0" x2="552.4" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="552.4" y1="415.0" x2="611.2" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="611.2" y1="415.0" x2="670.0" y2="356.9" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="670.0" y1="356.9" x2="728.8" y2="389.2" stroke="#d83b35" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="728.8" y1="389.2" x2="787.6" y2="415.0" stroke="#d83b35" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="787.6" y1="415.0" x2="846.4" y2="415.0" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="846.4" y1="415.0" x2="905.2" y2="111.4" stroke="#16834a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="905.2" y1="111.4" x2="964.0" y2="382.7" stroke="#d83b35" stroke-width="3.5" stroke-linecap="round"/>
 <text x="82.0" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#687078">12-17</text>
-<text x="523.0" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#687078">12-24</text>
-<text x="964.0" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#687078">12-31</text>
-<circle cx="964.0" cy="111.4" r="5" fill="#16834a" stroke="#fff" stroke-width="2"/>
-<text x="82" y="485" font-family="Arial,sans-serif" font-size="12" fill="#687078">Unique visitors recorded (sum): 7</text>
-<text x="964" y="485" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#687078">Updated 2027-01-01 09:43 UTC</text>
+<text x="552.4" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#687078">12-25</text>
+<text x="964.0" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#687078">01-01</text>
+<circle cx="964.0" cy="382.7" r="5" fill="#16834a" stroke="#fff" stroke-width="2"/>
+<text x="82" y="485" font-family="Arial,sans-serif" font-size="12" fill="#687078">Unique visitors recorded (sum): 12</text>
+<text x="964" y="485" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#687078">Updated 2027-01-02 09:05 UTC</text>
 </svg>
